@@ -194,6 +194,9 @@ In accordance with rigorous scientific standards:
 - **Evaluation Benchmark Report**: `outputs/evaluation/EVALUATION_REPORT.md`
 - **Hero Reasoning Map Overlay**: `outputs/hero_reasoning_overlay.png`
 - **Water Grounding Map Overlay**: `outputs/grounding_water_overlay.png`
+
+<img width="1891" height="952" alt="Screenshot 2026-12-24 102145" src="https://github.com/user-attachments/assets/9e4fb29f-31fc-451e-aa06-df3c4c8c83c1" />
+
 - **Judge Demo Runbook**: `DEMO_RUNBOOK.md`
 - **Recommended Demo Queries**: `SIH_DEMO_QUERIES.md`
 
