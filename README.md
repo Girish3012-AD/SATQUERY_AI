@@ -24,3 +24,4 @@ git clone [https://github.com/Girish3012-AD/SATQUERY_AI.git](https://github.com/
 cd SATQUERY_AI
 pip install -r requirements.txt
 python -m uvicorn api_server:app --host 0.0.0.0 --port 8000
+<img width="1892" height="1014" alt="Screenshot 2026-12-24 102101" src="https://github.com/user-attachments/assets/4e2e562e-b68a-4d4a-aa32-35b0a32ec1eb" />
