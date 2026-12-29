@@ -196,3 +196,6 @@ In accordance with rigorous scientific standards:
 - **Water Grounding Map Overlay**: `outputs/grounding_water_overlay.png`
 - **Judge Demo Runbook**: `DEMO_RUNBOOK.md`
 - **Recommended Demo Queries**: `SIH_DEMO_QUERIES.md`
+
+<img width="1892" height="1014" alt="Screenshot 2026-12-24 102101" src="https://github.com/user-attachments/assets/bdab6bf8-a9c7-4ba6-b157-86b192887014" />
+
