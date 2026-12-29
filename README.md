@@ -203,3 +203,6 @@ In accordance with rigorous scientific standards:
 <img width="1892" height="1014" alt="Screenshot 2026-12-24 102101" src="https://github.com/user-attachments/assets/bdab6bf8-a9c7-4ba6-b157-86b192887014" />
 
 <img width="1869" height="973" alt="Screenshot 2026-12-24 102205" src="https://github.com/user-attachments/assets/a552b607-f610-4abf-9de7-84a3514c4fbe" />
+
+<img width="1897" height="1014" alt="Screenshot 2026-12-24 102239" src="https://github.com/user-attachments/assets/c4c1a3c7-ca73-4a5b-b92e-2b7c2aaa9ef3" />
+
